@@ -91,7 +91,7 @@ try{const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'appl
 const I='h-12 w-full rounded-xl border border-line bg-card px-4 text-sm outline-none transition-colors placeholder:text-mute focus:border-teal'
 return <Sec id="book"><div className="panel relative overflow-hidden p-8 md:p-14">
 <div className="relative grid gap-12 md:grid-cols-2"><div><p className="eyebrow">Book the Gap Check</p><h2 className="display mt-4 text-4xl md:text-6xl"><Words t="Fixed price. Five days. Read-only."/></h2><p className="mt-5 text-mute">Tell us who you are. We will reply to arrange the NDA and confirm the fixed price.</p>
-<dl className="mt-10 space-y-2 text-sm"><div><dt className="inline text-mute">Contact: </dt><dd className="inline">S Kalyan</dd></div><div><dt className="inline text-mute">Email: </dt><dd className="inline"><a className="text-teal underline-offset-4 hover:underline" href="mailto:kalyansomalaraju@gmail.com">kalyansomalaraju@gmail.com</a></dd></div><div><dt className="inline text-mute">Phone: </dt><dd className="inline"><a className="font-mono" href="tel:+919963771174">+91 99637 71174</a></dd></div></dl></div>
+<dl className="mt-10 space-y-2 text-sm"><div><dt className="inline text-mute">Contact: </dt><dd className="inline">S Kalyan</dd></div><div><dt className="inline text-mute">Email: </dt><dd className="inline"><a className="text-teal underline-offset-4 hover:underline" href="mailto:kalyansomalaraju@hontrix-ai.com">kalyansomalaraju@hontrix-ai.com</a></dd></div><div><dt className="inline text-mute">Phone: </dt><dd className="inline"><a className="font-mono" href="tel:+919963771174">+91 99637 71174</a></dd></div></dl></div>
 {s==='ok'?<p role="status" className="self-center text-xl">Thank you. We will be in touch shortly.</p>:<form onSubmit={go} className="space-y-3">
 <label className="sr-only" htmlFor="n">Name</label><input id="n" name="name" required placeholder="Your name" className={I}/>
 <label className="sr-only" htmlFor="o">Organisation</label><input id="o" name="org" required placeholder="NBFC or lender" className={I}/>
@@ -99,7 +99,7 @@ return <Sec id="book"><div className="panel relative overflow-hidden p-8 md:p-14
 <label className="sr-only" htmlFor="p">Phone</label><input id="p" name="phone" type="tel" placeholder="Phone (optional)" className={I}/>
 <label className="sr-only" htmlFor="m">Message</label><textarea id="m" name="message" rows={3} placeholder="Anything we should know" className={I+' h-auto py-3'}/>
 <button disabled={s==='busy'} className="h-12 w-full rounded-full bg-teal text-sm font-medium text-[var(--on)] transition hover:brightness-110 disabled:opacity-60">{s==='busy'?'Sending…':'Request the fixed-price Gap Check'}</button>
-{s==='err'&&<p role="alert" className="text-sm text-red">Could not send. Please email kalyansomalaraju@gmail.com directly.</p>}</form>}</div></div>
+{s==='err'&&<p role="alert" className="text-sm text-red">Could not send. Please email kalyansomalaraju@hontrix-ai.com directly.</p>}</form>}</div></div>
 <footer className="mt-16 flex flex-wrap justify-between gap-4 border-t border-line pt-8 text-xs text-mute"><span>© Hontrix Finance Technology</span><span>Hontrix Pay · Disbursement Control</span></footer></Sec>}
 
 const CHAP=[['top','00 Gap'],['problem','01 Problem'],['checks','02 Checks'],['sample','03 Sample'],['demo','04 Demo'],['process','05 Process'],['deliverables','06 Pack'],['trust','07 Trust'],['book','08 Book']]
