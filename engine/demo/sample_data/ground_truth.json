@@ -1,0 +1,708 @@
+{
+  "seed": 7,
+  "n_loans": 2500,
+  "n_payouts": 2587,
+  "n_debits": 2589,
+  "cases": [
+    {
+      "case": "ACCT_MISMATCH",
+      "payout_id": "P-92501",
+      "utr": "332901539781",
+      "expected": [
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "ACCT_MISMATCH",
+      "payout_id": "P-92502",
+      "utr": "HDFCN52026533803379",
+      "expected": [
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "ACCT_MISMATCH",
+      "payout_id": "P-92503",
+      "utr": "274294062521",
+      "expected": [
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "ACCT_MISMATCH",
+      "payout_id": "P-92504",
+      "utr": "783000325610",
+      "expected": [
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "ACCT_MISMATCH",
+      "payout_id": "P-92505",
+      "utr": "HDFCN52026497238991",
+      "expected": [
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "SHARED_ACCT",
+      "payout_id": "P-92506",
+      "utr": "220925355996",
+      "expected": [
+        "SHARED_ACCT",
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "SHARED_ACCT",
+      "payout_id": "P-92507",
+      "utr": "200813278659",
+      "expected": [
+        "SHARED_ACCT",
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "SHARED_ACCT",
+      "payout_id": "P-92508",
+      "utr": "HDFCN52026262210747",
+      "expected": [
+        "SHARED_ACCT",
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "SHARED_ACCT",
+      "payout_id": "P-92509",
+      "utr": "597116863097",
+      "expected": [
+        "SHARED_ACCT",
+        "ACCT_MISMATCH"
+      ]
+    },
+    {
+      "case": "JOINT_ACCOUNT_DECOY",
+      "payout_id": "P-92510",
+      "utr": "HDFCN52026176415045",
+      "expected": [
+        "SHARED_ACCT"
+      ],
+      "reviewer": "Legit"
+    },
+    {
+      "case": "JOINT_ACCOUNT_DECOY",
+      "payout_id": "P-92511",
+      "utr": "787128156386",
+      "expected": [
+        "SHARED_ACCT"
+      ],
+      "reviewer": "Legit"
+    },
+    {
+      "case": "OVER_SANCTION",
+      "payout_id": "P-92512",
+      "utr": "210826715889",
+      "expected": [
+        "OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "OVER_SANCTION",
+      "payout_id": "P-92513",
+      "utr": "337517138885",
+      "expected": [
+        "OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "OVER_SANCTION",
+      "payout_id": "P-92514",
+      "utr": "215881263153",
+      "expected": [
+        "OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "OVER_SANCTION",
+      "payout_id": "P-92515",
+      "utr": "427699980757",
+      "expected": [
+        "OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "CUM_OVER_SANCTION",
+      "payout_id": "P-92517",
+      "utr": "301757549344",
+      "expected": [
+        "CUM_OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "CUM_OVER_SANCTION",
+      "payout_id": "P-92519",
+      "utr": "989545179638",
+      "expected": [
+        "CUM_OVER_SANCTION"
+      ]
+    },
+    {
+      "case": "NO_LOAN_RECORD",
+      "payout_id": "P-92520",
+      "utr": "510135295048",
+      "expected": [
+        "NO_LOAN_RECORD"
+      ]
+    },
+    {
+      "case": "NO_LOAN_RECORD",
+      "payout_id": "P-92521",
+      "utr": "358342248244",
+      "expected": [
+        "NO_LOAN_RECORD"
+      ]
+    },
+    {
+      "case": "NO_LOAN_RECORD",
+      "payout_id": "P-92522",
+      "utr": "183919269697",
+      "expected": [
+        "NO_LOAN_RECORD"
+      ]
+    },
+    {
+      "case": "DUPLICATE",
+      "payout_id": "P-92524",
+      "utr": "981311745066",
+      "expected": [
+        "DUPLICATE"
+      ]
+    },
+    {
+      "case": "DUPLICATE",
+      "payout_id": "P-92526",
+      "utr": "HDFCN52026898432588",
+      "expected": [
+        "DUPLICATE"
+      ]
+    },
+    {
+      "case": "DUPLICATE",
+      "payout_id": "P-92528",
+      "utr": "HDFCN52026749913945",
+      "expected": [
+        "DUPLICATE"
+      ]
+    },
+    {
+      "case": "DUPLICATE",
+      "payout_id": "P-92530",
+      "utr": "417817531116",
+      "expected": [
+        "DUPLICATE"
+      ]
+    },
+    {
+      "case": "NAME_MISMATCH",
+      "payout_id": "P-92531",
+      "utr": "425406224008",
+      "expected": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_MISMATCH",
+      "payout_id": "P-92532",
+      "utr": "475278286250",
+      "expected": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_MISMATCH",
+      "payout_id": "P-92533",
+      "utr": "365754859065",
+      "expected": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92534",
+      "utr": "902196409105",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92535",
+      "utr": "998182883102",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92536",
+      "utr": "141965915610",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92537",
+      "utr": "154485751991",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92538",
+      "utr": "138474628356",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "NAME_VARIANT_DECOY",
+      "payout_id": "P-92539",
+      "utr": "361763614701",
+      "must_not": [
+        "NAME_MISMATCH"
+      ]
+    },
+    {
+      "case": "VELOCITY_ACCT",
+      "payout_id": "P-92540",
+      "utr": "798223235737",
+      "expected": [
+        "VELOCITY_ACCT"
+      ]
+    },
+    {
+      "case": "VELOCITY_ACCT",
+      "payout_id": "P-92541",
+      "utr": "340648557778",
+      "expected": [
+        "VELOCITY_ACCT"
+      ]
+    },
+    {
+      "case": "VELOCITY_ACCT",
+      "payout_id": "P-92542",
+      "utr": "HDFCN52026935315079",
+      "expected": [
+        "VELOCITY_ACCT"
+      ]
+    },
+    {
+      "case": "VELOCITY_ACCT",
+      "payout_id": "P-92543",
+      "utr": "772033151554",
+      "expected": [
+        "VELOCITY_ACCT"
+      ]
+    },
+    {
+      "case": "VELOCITY_ACCT",
+      "payout_id": "P-92544",
+      "utr": "HDFCN52026971506416",
+      "expected": [
+        "VELOCITY_ACCT"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92545",
+      "utr": "HDFCN52026170093877",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92546",
+      "utr": "280090743654",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92547",
+      "utr": "228265664756",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92548",
+      "utr": "667268575889",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92549",
+      "utr": "987761870252",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92550",
+      "utr": "HDFCN52026608282477",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92551",
+      "utr": "741748964042",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92552",
+      "utr": "741986171142",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92553",
+      "utr": "636316817565",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92554",
+      "utr": "225026555648",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92555",
+      "utr": "413714432748",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92556",
+      "utr": "387317817018",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92557",
+      "utr": "HDFCN52026115150661",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92558",
+      "utr": "382381376716",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92559",
+      "utr": "139186300466",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92560",
+      "utr": "HDFCN52026169896418",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92561",
+      "utr": "843563147430",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92562",
+      "utr": "806647216180",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92563",
+      "utr": "790200765918",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92564",
+      "utr": "323026075945",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92565",
+      "utr": "312366266231",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92566",
+      "utr": "320746905921",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92567",
+      "utr": "600744926727",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92568",
+      "utr": "823785580615",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92569",
+      "utr": "649973922294",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92570",
+      "utr": "HDFCN52026749100240",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92571",
+      "utr": "HDFCN52026868212643",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92572",
+      "utr": "574575481769",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92573",
+      "utr": "HDFCN52026420465076",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "VELOCITY_BOOK",
+      "payout_id": "P-92574",
+      "utr": "HDFCN52026476231953",
+      "expected": [
+        "VELOCITY_BOOK"
+      ]
+    },
+    {
+      "case": "OFF_HOURS",
+      "payout_id": "P-92575",
+      "utr": "HDFCN52026819174608",
+      "expected": [
+        "OFF_HOURS"
+      ]
+    },
+    {
+      "case": "OFF_HOURS",
+      "payout_id": "P-92576",
+      "utr": "789038138909",
+      "expected": [
+        "OFF_HOURS"
+      ]
+    },
+    {
+      "case": "OFF_HOURS",
+      "payout_id": "P-92577",
+      "utr": "890130794201",
+      "expected": [
+        "OFF_HOURS"
+      ]
+    },
+    {
+      "case": "HV_NEW_PAYEE",
+      "payout_id": "P-92578",
+      "utr": "745406412573",
+      "expected": [
+        "HV_NEW_PAYEE"
+      ]
+    },
+    {
+      "case": "HV_NEW_PAYEE",
+      "payout_id": "P-92579",
+      "utr": "HDFCN52026294262230",
+      "expected": [
+        "HV_NEW_PAYEE"
+      ]
+    },
+    {
+      "case": "UNMATCHED_PAYOUT",
+      "payout_id": "P-92580",
+      "utr": "340322426617",
+      "expected": [
+        "UNMATCHED_PAYOUT"
+      ]
+    },
+    {
+      "case": "UNMATCHED_PAYOUT",
+      "payout_id": "P-92581",
+      "utr": "455323523534",
+      "expected": [
+        "UNMATCHED_PAYOUT"
+      ]
+    },
+    {
+      "case": "UNMATCHED_PAYOUT",
+      "payout_id": "P-92582",
+      "utr": "585122841394",
+      "expected": [
+        "UNMATCHED_PAYOUT"
+      ]
+    },
+    {
+      "case": "AMOUNT_MISMATCH",
+      "payout_id": "P-92583",
+      "utr": "650892425629",
+      "expected": [
+        "AMOUNT_MISMATCH"
+      ]
+    },
+    {
+      "case": "AMOUNT_MISMATCH",
+      "payout_id": "P-92584",
+      "utr": "122821633864",
+      "expected": [
+        "AMOUNT_MISMATCH"
+      ]
+    },
+    {
+      "case": "DATE_MISMATCH",
+      "payout_id": "P-92585",
+      "utr": "HDFCN52026893774084",
+      "expected": [
+        "DATE_MISMATCH"
+      ]
+    },
+    {
+      "case": "DATE_MISMATCH",
+      "payout_id": "P-92586",
+      "utr": "HDFCN52026630217197",
+      "expected": [
+        "DATE_MISMATCH"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": null,
+      "utr": "546423978570",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": null,
+      "utr": "736960565491",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": null,
+      "utr": "311565670783",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": null,
+      "utr": "997443178560",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": null,
+      "utr": "132646705568",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    },
+    {
+      "case": "UNAPPROVED_DEBIT",
+      "payout_id": "P-92587",
+      "utr": "340560806070",
+      "item_type": "debit",
+      "expected": [
+        "UNAPPROVED_DEBIT"
+      ]
+    }
+  ]
+}

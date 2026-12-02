@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hontrix Pay | Gap Check</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<aside class="side" aria-label="Main">
+  <a class="brand" href="#start" aria-label="Hontrix Pay home">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="6" fill="#0EA5A4"/><path d="M7 7v12M19 7v12M7 13h12" stroke="#0B1F3A" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span>Hontrix Pay<small>Gap Check</small></span>
+  </a>
+  <nav>
+    <a href="#start" data-nav="start"><svg viewBox="0 0 20 20"><path d="M10 3v10M6 7l4-4 4 4M4 16h12"/></svg>New gap check</a>
+    <a href="#overview" data-nav="overview" class="needs-result"><svg viewBox="0 0 20 20"><path d="M3 4h6v6H3zM11 4h6v3h-6zM11 9h6v7h-6zM3 12h6v4H3z"/></svg>Overview</a>
+    <a href="#findings" data-nav="findings" class="needs-result"><svg viewBox="0 0 20 20"><path d="M4 5h12M4 10h12M4 15h8"/></svg>Findings<span class="badge" id="navCount"></span></a>
+    <a href="#method" data-nav="method" class="needs-result"><svg viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5zM12 3v3h3M8 10h4M8 13h4"/></svg>Method and data</a>
+  </nav>
+  <div class="trust">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l6 2.5v5c0 4-2.6 6.6-6 8-3.4-1.4-6-4-6-8v-5z"/><path d="M7.5 10l2 2 3.5-4"/></svg>
+    <p>Runs on this computer. Your files are never uploaded.</p>
+    <button class="linkbtn" id="resetBtn" type="button">Delete uploaded files</button>
+  </div>
+</aside>
+<div class="main">
+  <header class="top">
+    <h1 id="pageTitle">New gap check</h1>
+    <label class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13.5 13.5L17 17"/></svg>
+      <input id="globalSearch" type="search" placeholder="Search payout, loan, account, name" autocomplete="off" aria-label="Search findings"></label>
+    <div class="topright">
+      <span class="runchip" id="runChip" hidden></span>
+      <a class="btn sm" id="dlPdf" href="/api/download/pdf" hidden>Download PDF</a>
+      <a class="btn sm" id="dlXlsx" href="/api/download/xlsx" hidden>Download workbook</a>
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark theme" title="Theme"><svg viewBox="0 0 20 20"><path d="M16 11.5A6.5 6.5 0 018.5 4 6.5 6.5 0 1016 11.5z"/></svg></button>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="scrim" hidden></div>
+<aside id="sheet" class="sheet" role="dialog" aria-modal="true" aria-label="Item detail" hidden></aside>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "sanction": {
+    "loan_id": "Loan Account No",
+    "borrower_name": "Customer Name",
+    "kyc_account": "KYC Bank A/c",
+    "kyc_ifsc": "KYC IFSC",
+    "sanctioned_amount": "Sanctioned Amount (Rs)",
+    "sanction_date": "Sanction Date"
+  },
+  "payout": {
+    "payout_id": "Payout Ref",
+    "loan_id": "Loan No",
+    "amount": "Disbursed Amount",
+    "payout_dt": "Payout Date Time",
+    "payee_account": "Beneficiary A/c No",
+    "payee_ifsc": "Beneficiary IFSC",
+    "payee_name": "Name as per Bank",
+    "approval_status": "Approval Status",
+    "approved_by": "Approved By",
+    "utr": "UTR No"
+  },
+  "bank": {
+    "txn_date": "Date",
+    "narration": "Narration",
+    "debit": "Withdrawal Amt.",
+    "credit": "Deposit Amt.",
+    "ref": "Chq./Ref.No."
+  }
+}

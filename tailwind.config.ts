@@ -1,0 +1,2 @@
+import type {Config} from 'tailwindcss'
+export default {content:['./app/**/*.tsx','./components/**/*.tsx'],theme:{extend:{colors:{bg:'var(--bg)',fg:'var(--fg)',mute:'var(--mute)',line:'var(--line)',card:'var(--card)',teal:'var(--teal)',ind:'var(--ind)',red:'var(--red)'},fontFamily:{sans:['var(--font-geist-sans)','system-ui','sans-serif'],mono:['var(--font-geist-mono)','ui-monospace','monospace']}}},plugins:[]} satisfies Config
