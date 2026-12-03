@@ -187,7 +187,7 @@ function viewOverview() {
       <div class="chart">${dailyChart(r)}</div>
     </section>
   </div>
-  <section class="panel" style="margin-top:16px"><h2>Start with these</h2><p class="sub">Highest-scoring items that need review.</p>
+  <section class="panel" style="margin-top:16px"><h2>Find these</h2><p class="sub">Highest-scoring items that need review.</p>
     ${top.length ? `<div class="tbl-wrap"><table><thead><tr><th>Item</th><th class="num">Amount</th><th>What was flagged</th><th>Score</th><th>Band</th></tr></thead><tbody>
       ${top.map(i => `<tr data-open="${esc(i.id)}"><td class="id">${esc(i.id)}</td><td class="num">${rs(i.amount)}</td><td class="flags">${esc(i.labels.join('; '))}</td><td>${i.score}</td><td><span class="chip b-${i.band}">${i.band}</span></td></tr>`).join('')}</tbody></table></div>
       <div class="actions" style="padding:12px 16px;margin:0"><a class="btn sm" href="#findings">See all ${r.n_flagged} findings</a></div>` : '<div class="empty"><b>No items to review</b></div>'}
